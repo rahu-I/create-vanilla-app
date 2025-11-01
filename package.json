@@ -1,0 +1,14 @@
+{
+ "name": "create-vanilla-app",
+ "version": "1.0.0",
+ "description": "A CLI tool to generate a basic web app with HTML, CSS, and JavaScript",
+ "main": "index.js",
+ "bin": {
+    "create-vanilla-app": "index.js" 
+ },
+ "scripts": {
+    "start": "node index.js"
+ },
+ "author": "Rahul Agarwal",
+ "license": "ISC"
+}
